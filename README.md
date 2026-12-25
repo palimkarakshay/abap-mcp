@@ -3,6 +3,7 @@
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_abap--mcp-0098FF?logo=githubcopilot&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=abap-mcp&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22abap-mcp%22%5D%7D)
 [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install-24bfa5?logo=githubcopilot&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=abap-mcp&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22abap-mcp%22%5D%7D&quality=insiders)
 [![npm](https://img.shields.io/npm/v/abap-mcp?logo=npm)](https://www.npmjs.com/package/abap-mcp)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/palimkarakshay/abap-mcp/badge)](https://scorecard.dev/viewer/?uri=github.com/palimkarakshay/abap-mcp)
 
 **Make your AI coding agent an expert SAP ABAP & RAP consultant — local by default. No SAP
 system, no credentials, one command to install.**
